@@ -1,0 +1,24 @@
+
+Filesystem                Size      Used Available Use% Mounted on
+/dev/root                 5.0G      1.5G      3.5G  31% /
+devtmpfs                116.3M         0    116.3M   0% /dev
+#!/bin/bash
+pwd
+   0 vi /tmp/file.txt
+   1 clear
+   2 df -h | head -3 >> /tmp/file.txt 
+   3 chmod g+wx /tmp/file.txt 
+   4 chmod o-rwx /tmp/file.txt 
+   5 ls -al /tmp/file.txt 
+   6 vi myfirstbashscript.sh
+   7 clear
+   8 chmod u+x myfirstbashscript.sh 
+   9 ls -l myfirstbashscript.sh 
+  10 export USER=Kateryna
+  11 echo $USER
+  12 vi myfirstbashscript.sh 
+  13 clear
+  14 ./myfirstbashscript.sh 
+  15 cat myfirstbashscript.sh >> /tmp/file.txt 
+  16 cat /tmp/file.txt 
+  17 history >> /tmp/file.txt 

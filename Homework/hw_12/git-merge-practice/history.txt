@@ -1,0 +1,14 @@
+    1  cd ~/Linux/hw_12
+    2  git clone git@github.com:KaterynaDol/git-merge-practice.git
+    3  cd git-merge-practice
+    4  git checkout -b feature
+    5  vi README.md
+    6  vi .gitignore
+    7  git status
+    8  git commit -am "Change README.md and .gitignore"
+    9  git show
+   10  git push -u origin feature
+   11  git commit --amend -m "Change README.md and .gitignore amend"
+   12  git push --force-with-lease origin feature
+   13  git checkout main
+   14  git merge feature

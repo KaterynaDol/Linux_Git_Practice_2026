@@ -1,0 +1,6 @@
+Start
+Mon Sep 21 17:06:39 UTC 2026
+sys
+tmp
+usr
+var
